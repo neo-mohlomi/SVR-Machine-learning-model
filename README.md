@@ -46,8 +46,7 @@ Target variable:
 * Feature relationships were plotted for better understanding
 
 
-## 📬 Contact
+## Contact
 
 If you have any questions or suggestions, feel free to reach out.
 
----
